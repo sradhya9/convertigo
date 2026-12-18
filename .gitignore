@@ -1,0 +1,61 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Packaging & build artifacts (PyInstaller / setuptools)
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+packaging/stage/
+
+# Compiled native Windows binaries & debug symbols
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+
+# Local runtime data, logs, environment & test artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+test_samples/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
